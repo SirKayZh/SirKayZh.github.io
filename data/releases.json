@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T10:29:22.324124+00:00",
+  "updated_at": "2026-11-30T11:41:54.774607+00:00",
   "releases": {
     "markmate": {
       "tag": "v2.2.2",
@@ -41,7 +41,7 @@
         {
           "name": "MarkMate-2.2.2-x64-setup.exe",
           "size": 84025571,
-          "download_count": 7,
+          "download_count": 8,
           "url": "https://github.com/SirKayZh/markmate/releases/download/v2.2.2/MarkMate-2.2.2-x64-setup.exe"
         },
         {
@@ -74,7 +74,7 @@
         {
           "name": "update.json",
           "size": 399,
-          "download_count": 29,
+          "download_count": 33,
           "url": "https://github.com/SirKayZh/workpier/releases/download/v2.8.0/update.json"
         },
         {
