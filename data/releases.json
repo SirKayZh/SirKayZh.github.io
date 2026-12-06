@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T10:47:59.297282+00:00",
+  "updated_at": "2026-12-06T10:27:44.996532+00:00",
   "releases": {
     "markmate": {
       "tag": "v2.3.0",
@@ -11,13 +11,13 @@
         {
           "name": "MarkMate-2.3.0-amd64.deb",
           "size": 79478202,
-          "download_count": 0,
+          "download_count": 2,
           "url": "https://github.com/SirKayZh/markmate/releases/download/v2.3.0/MarkMate-2.3.0-amd64.deb"
         },
         {
           "name": "MarkMate-2.3.0-arm64-mac.zip",
           "size": 98935169,
-          "download_count": 0,
+          "download_count": 1,
           "url": "https://github.com/SirKayZh/markmate/releases/download/v2.3.0/MarkMate-2.3.0-arm64-mac.zip"
         },
         {
@@ -29,7 +29,7 @@
         {
           "name": "MarkMate-2.3.0-mac.zip",
           "size": 104990183,
-          "download_count": 0,
+          "download_count": 1,
           "url": "https://github.com/SirKayZh/markmate/releases/download/v2.3.0/MarkMate-2.3.0-mac.zip"
         },
         {
@@ -41,7 +41,7 @@
         {
           "name": "MarkMate-2.3.0-x64-setup.exe",
           "size": 84049207,
-          "download_count": 1,
+          "download_count": 3,
           "url": "https://github.com/SirKayZh/markmate/releases/download/v2.3.0/MarkMate-2.3.0-x64-setup.exe"
         },
         {
@@ -59,7 +59,7 @@
         {
           "name": "MarkMate-2.3.0-x86_64.run",
           "size": 168,
-          "download_count": 0,
+          "download_count": 1,
           "url": "https://github.com/SirKayZh/markmate/releases/download/v2.3.0/MarkMate-2.3.0-x86_64.run"
         }
       ]
@@ -80,13 +80,13 @@
         {
           "name": "WorkPier-2.8.0-win-x64.zip",
           "size": 158029017,
-          "download_count": 1,
+          "download_count": 2,
           "url": "https://github.com/SirKayZh/workpier/releases/download/v2.8.0/WorkPier-2.8.0-win-x64.zip"
         },
         {
           "name": "WorkPier-2.8.0.dmg",
           "size": 142040210,
-          "download_count": 4,
+          "download_count": 5,
           "url": "https://github.com/SirKayZh/workpier/releases/download/v2.8.0/WorkPier-2.8.0.dmg"
         }
       ]
