@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T10:27:44.996532+00:00",
+  "updated_at": "2026-12-07T11:38:48.091200+00:00",
   "releases": {
     "markmate": {
       "tag": "v2.3.0",
@@ -11,7 +11,7 @@
         {
           "name": "MarkMate-2.3.0-amd64.deb",
           "size": 79478202,
-          "download_count": 2,
+          "download_count": 3,
           "url": "https://github.com/SirKayZh/markmate/releases/download/v2.3.0/MarkMate-2.3.0-amd64.deb"
         },
         {
@@ -23,7 +23,7 @@
         {
           "name": "MarkMate-2.3.0-arm64.dmg",
           "size": 112337944,
-          "download_count": 1,
+          "download_count": 3,
           "url": "https://github.com/SirKayZh/markmate/releases/download/v2.3.0/MarkMate-2.3.0-arm64.dmg"
         },
         {
@@ -35,25 +35,25 @@
         {
           "name": "MarkMate-2.3.0-x64-portable.exe",
           "size": 83831367,
-          "download_count": 1,
+          "download_count": 5,
           "url": "https://github.com/SirKayZh/markmate/releases/download/v2.3.0/MarkMate-2.3.0-x64-portable.exe"
         },
         {
           "name": "MarkMate-2.3.0-x64-setup.exe",
           "size": 84049207,
-          "download_count": 3,
+          "download_count": 6,
           "url": "https://github.com/SirKayZh/markmate/releases/download/v2.3.0/MarkMate-2.3.0-x64-setup.exe"
         },
         {
           "name": "MarkMate-2.3.0-x64.dmg",
           "size": 121829032,
-          "download_count": 1,
+          "download_count": 2,
           "url": "https://github.com/SirKayZh/markmate/releases/download/v2.3.0/MarkMate-2.3.0-x64.dmg"
         },
         {
           "name": "MarkMate-2.3.0-x86_64.AppImage",
           "size": 114706102,
-          "download_count": 1,
+          "download_count": 2,
           "url": "https://github.com/SirKayZh/markmate/releases/download/v2.3.0/MarkMate-2.3.0-x86_64.AppImage"
         },
         {
@@ -74,7 +74,7 @@
         {
           "name": "update.json",
           "size": 399,
-          "download_count": 52,
+          "download_count": 53,
           "url": "https://github.com/SirKayZh/workpier/releases/download/v2.8.0/update.json"
         },
         {
