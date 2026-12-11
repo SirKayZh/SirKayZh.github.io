@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T16:54:46.653099+00:00",
+  "updated_at": "2026-12-11T18:16:00.665179+00:00",
   "releases": {
     "markmate": {
       "tag": "v2.3.0",
@@ -17,7 +17,7 @@
         {
           "name": "MarkMate-2.3.0-arm64-mac.zip",
           "size": 98935169,
-          "download_count": 2,
+          "download_count": 3,
           "url": "https://github.com/SirKayZh/markmate/releases/download/v2.3.0/MarkMate-2.3.0-arm64-mac.zip"
         },
         {
@@ -74,7 +74,7 @@
         {
           "name": "update.json",
           "size": 399,
-          "download_count": 62,
+          "download_count": 67,
           "url": "https://github.com/SirKayZh/workpier/releases/download/v2.8.0/update.json"
         },
         {
