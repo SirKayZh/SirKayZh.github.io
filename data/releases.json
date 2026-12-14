@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T16:04:04.034684+00:00",
+  "updated_at": "2026-12-14T17:31:01.569176+00:00",
   "releases": {
     "markmate": {
       "tag": "v2.3.0",
@@ -17,7 +17,7 @@
         {
           "name": "MarkMate-2.3.0-arm64-mac.zip",
           "size": 98935169,
-          "download_count": 3,
+          "download_count": 4,
           "url": "https://github.com/SirKayZh/markmate/releases/download/v2.3.0/MarkMate-2.3.0-arm64-mac.zip"
         },
         {
