@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T13:30:27.488127+00:00",
+  "updated_at": "2026-12-17T08:30:24.699047+00:00",
   "releases": {
     "markmate": {
       "tag": "v2.3.0",
@@ -74,7 +74,7 @@
         {
           "name": "update.json",
           "size": 399,
-          "download_count": 70,
+          "download_count": 71,
           "url": "https://github.com/SirKayZh/workpier/releases/download/v2.8.0/update.json"
         },
         {
