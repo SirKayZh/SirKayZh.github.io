@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T09:23:46.549893+00:00",
+  "updated_at": "2026-12-31T09:29:53.888036+00:00",
   "releases": {
     "markmate": {
       "tag": "v2.3.0",
@@ -23,7 +23,7 @@
         {
           "name": "MarkMate-2.3.0-arm64.dmg",
           "size": 112337944,
-          "download_count": 10,
+          "download_count": 11,
           "url": "https://github.com/SirKayZh/markmate/releases/download/v2.3.0/MarkMate-2.3.0-arm64.dmg"
         },
         {
@@ -74,19 +74,19 @@
         {
           "name": "update.json",
           "size": 399,
-          "download_count": 105,
+          "download_count": 108,
           "url": "https://github.com/SirKayZh/workpier/releases/download/v2.8.0/update.json"
         },
         {
           "name": "WorkPier-2.8.0-win-x64.zip",
           "size": 158029017,
-          "download_count": 2,
+          "download_count": 3,
           "url": "https://github.com/SirKayZh/workpier/releases/download/v2.8.0/WorkPier-2.8.0-win-x64.zip"
         },
         {
           "name": "WorkPier-2.8.0.dmg",
           "size": 142040210,
-          "download_count": 5,
+          "download_count": 6,
           "url": "https://github.com/SirKayZh/workpier/releases/download/v2.8.0/WorkPier-2.8.0.dmg"
         }
       ]
