@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T09:51:04.122361+00:00",
+  "updated_at": "2027-01-02T09:14:12.087147+00:00",
   "releases": {
     "markmate": {
       "tag": "v2.3.0",
@@ -65,29 +65,29 @@
       ]
     },
     "clouddock": {
-      "tag": "v2.8.0",
-      "name": "WorkPier v2.8.0",
-      "published_at": "2026-11-18T10:27:55Z",
-      "notes_md": "这一版加上收藏、常用网站，并让登录保持得更久。\n\n- 可以把正在看的网页收进收藏\n- 新标签页上的常用网站可以自己加、改名、调整顺序，也可以恢复成默认的一组\n- 同一个账号里的标签页可以拖动排序\n- 网站本来一退出就丢掉的登录，会留到浏览器允许的最长时间（400 天）。每次打开，以及开着的时候每 12 小时，到期日会再往后推。网站自己让登录失效时，还是要重新登录\n- Windows 上 `Ctrl+1` 到 `Ctrl+9` 可以切当前工作区里的账号，和侧边栏上标的快捷键一致。macOS 仍是 `⌘1` 到 `⌘9`\n- 焦点在网页里时，Windows 也能用菜单上的快捷键：`Ctrl+F` 查找，`Ctrl+N` 新窗口，`Ctrl+T` / `Ctrl+W` 开关标签，`Ctrl+B` 收起侧边栏，`Ctrl+D` 收藏，以及后退、前进、刷新、缩放。macOS 仍是 `⌘`\n- 页内查找会马上标出匹配了几处。刚输入停在第一处，`Ctrl+G` 下一处，`Ctrl+Shift+G` 上一处\n- 在「密码」菜单里删掉一条已保存的密码后，这一条会马上从菜单里消失\n\nmacOS 下载 `WorkPier-2.8.0.dmg`。Windows 下载 `WorkPier-2.8.0-win-x64.zip`，解压后双击 `WorkPier\\WorkPier.exe`。已经装着 2.6.1 或 2.7.0 的，下次打开大约 5 秒后会提醒更新，也可以在「帮助 → 检查更新」里自己升级。",
-      "html_url": "https://github.com/SirKayZh/workpier/releases/tag/v2.8.0",
+      "tag": "v2.8.2",
+      "name": "WorkPier v2.8.2",
+      "published_at": "2027-01-02T08:17:18Z",
+      "notes_md": "这一版主要是让第一次用的人更容易看懂、更不容易点错。\n\n- 删除账号前的确认框会说明：这个账号保存的密码会一起删掉，并写出具体个数\n- 左下角新增「⚙ 设置」：已保存的密码、退出所有账号的登录、页面内查找和缩放、新建窗口、检查更新都在里面。Windows 上菜单栏隐藏时，这些功能以前找不到\n- 账号上右键，可以「移到分组」；默认的分组也可以改名了。「工作区」这个说法统一改叫「分组」，新装时默认分组叫「默认分组」\n- 点「不恢复，打开空白页」之前会先问一次，并说明会关掉几个网页\n- 账号行上的 ✕ 去掉了，删除放进 ••• 菜单；选中的账号一直显示 •••\n- 腾讯云账号的自动名称改成「腾讯云 · …末四位」，完整账号 ID 放在下面一行；第一次识别出名字时会提示可以改名\n- 切换分组后，会提示进了哪个分组、里面有几个账号；空分组会说明账号在别的分组里；分组下拉里显示每个分组的账号数\n- 同一个账号里来回切标签，页面保持打开，不用重新加载。切到别的账号后，原来那个账号里没在看的页面仍会卸掉\n- 切回之前看过的页面不用再刷新：页面放到后台 30 秒后自动冻结，几乎不占 CPU 和内存，内容和输入都原样保留，切回来马上接着用\n- 后台页面自动保留最近 6 页、最多 30 分钟；内存紧张时先释放最久没看的那一页。设置 ▸ 后台页面 里可以改成「多保留几页」「短时保留最近 2 页」或「用完即卸」\n- 退出登录、保存密码之后，标签栏右侧会有一句结果提示\n- 工具栏增加放大镜（页内查找）；收藏面板说明「点开后在当前账号里打开」\n- 「Cookie」「会话」「缓存」等说法改成日常用语：「退出登录」「彻底清空网站数据」\n- 检查更新连不上时，改成一句人话提示；选本地更新文件的入口放进「高级」\n- 新标签页：「恢复默认」要再点一次确认；移除网站后可以撤销\n- 文字更大更清楚：最小字号 12px，灰色小字加深，关闭和删除按钮加大\n",
+      "html_url": "https://github.com/SirKayZh/workpier/releases/tag/v2.8.2",
       "assets": [
         {
           "name": "update.json",
           "size": 399,
-          "download_count": 110,
-          "url": "https://github.com/SirKayZh/workpier/releases/download/v2.8.0/update.json"
+          "download_count": 2,
+          "url": "https://github.com/SirKayZh/workpier/releases/download/v2.8.2/update.json"
         },
         {
-          "name": "WorkPier-2.8.0-win-x64.zip",
-          "size": 158029017,
-          "download_count": 3,
-          "url": "https://github.com/SirKayZh/workpier/releases/download/v2.8.0/WorkPier-2.8.0-win-x64.zip"
+          "name": "WorkPier-2.8.2-win-x64.zip",
+          "size": 158079099,
+          "download_count": 1,
+          "url": "https://github.com/SirKayZh/workpier/releases/download/v2.8.2/WorkPier-2.8.2-win-x64.zip"
         },
         {
-          "name": "WorkPier-2.8.0.dmg",
-          "size": 142040210,
-          "download_count": 6,
-          "url": "https://github.com/SirKayZh/workpier/releases/download/v2.8.0/WorkPier-2.8.0.dmg"
+          "name": "WorkPier-2.8.2.dmg",
+          "size": 141777570,
+          "download_count": 1,
+          "url": "https://github.com/SirKayZh/workpier/releases/download/v2.8.2/WorkPier-2.8.2.dmg"
         }
       ]
     },
